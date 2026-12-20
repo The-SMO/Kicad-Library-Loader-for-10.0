@@ -13,5 +13,6 @@ Which then loads into KiCAD
 <img width="696" height="697" alt="image" src="https://github.com/user-attachments/assets/9d024ae3-9d30-401e-94aa-e462adf27912" />
 
 
-Ill make it an exe if it comes popular
+Ill make it an exe if it comes popular.
+
 This is not a plugin and is a standalone program
