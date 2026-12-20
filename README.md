@@ -1,3 +1,5 @@
+Install python and then run the file.
+
 Loads components from a project folder like this:
 (These components are from ultra librarian)
 <img width="1491" height="1048" alt="image" src="https://github.com/user-attachments/assets/9bbe6e39-4404-4cef-a027-9c117b5ae26a" />
