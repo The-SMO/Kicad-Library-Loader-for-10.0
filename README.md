@@ -18,3 +18,12 @@ Ill make it an exe if it comes popular.
 This is not a plugin and is a standalone program.
 
 Any questions, you can go to discussions in this github page and create a new thread. 😉
+
+Features and outcomes of program:
+Components automatically get sorted into kicad project folder.
+<img width="431" height="1269" alt="image" src="https://github.com/user-attachments/assets/a22cb535-33b3-4eb0-90c3-9f74364b895d" />
+
+Program attempts to set the value to components actual value (0.1uF instead of manufacture code... code is still stored in symbol and shown in BOM). (Value for manufacture code isnt set properly to correct field; so I might fix that in the future)
+
+<img width="187" height="102" alt="image" src="https://github.com/user-attachments/assets/3aaaa673-96fd-47e9-a9c1-df6d8af34ec1" />
+
