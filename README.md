@@ -15,4 +15,6 @@ Which then loads into KiCAD
 
 Ill make it an exe if it comes popular.
 
-This is not a plugin and is a standalone program
+This is not a plugin and is a standalone program.
+
+Any questions, you can go to discussions in this github page and create a new thread. 😉
